@@ -27,6 +27,7 @@ A concept website for a beauty house and spa in Zamalek, Cairo: facials, hair, h
 | ![Desktop hero](screenshots/desktop-hero.png) | ![Treatments](screenshots/desktop-treatments.png) |
 | ![Booking](screenshots/desktop-booking.png) | ![Team](screenshots/desktop-team.png) |
 | ![Arabic](screenshots/desktop-arabic.png) | ![Dark](screenshots/desktop-dark.png) |
+| ![Arabic visit](screenshots/desktop-arabic-visit.png) | ![Gallery](screenshots/desktop-gallery.png) |
 | ![Mobile](screenshots/mobile-hero.png) | ![Mobile booking](screenshots/mobile-booking.png) |
 
 ## Run it locally
